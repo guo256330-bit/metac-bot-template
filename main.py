@@ -711,6 +711,7 @@ if __name__ == "__main__":
     # whichever default models forecasting-tools picks based on your env vars;
     # uncomment and edit to pin specific models.
     template_bot = FallTemplateBot2026(
+    llms={"default": GeneralLlm(model="openrouter/openai/gpt-oss-120b:free", temperature=0.3, timeout=40, allowed_tries=2), "summarizer": "openai/gpt-oss-120b:free", "researcher": "openai/gpt-oss-120b:free", "parser": "openai/gpt-oss-120b:free"},
         research_reports_per_question=1,
         predictions_per_research_report=5,
         use_research_summary_to_forecast=False,
@@ -757,7 +758,7 @@ if __name__ == "__main__":
         )
         forecast_reports = seasonal_tournament_reports + minibench_reports
     elif run_mode == "metaculus_cup":
-        # The Metaculus Cup may be uninitialized near the start of a season
+
         # (Jan/May/Sep). MetaculusClient.ACX_2025_TOURNAMENT = 32564 and
         # MetaculusClient.AI_2027_TOURNAMENT_ID = "ai-2027" are also valid
         # targets here.
