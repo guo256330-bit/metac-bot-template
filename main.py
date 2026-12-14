@@ -711,7 +711,8 @@ if __name__ == "__main__":
     # whichever default models forecasting-tools picks based on your env vars;
     # uncomment and edit to pin specific models.
     template_bot = FallTemplateBot2026(
-    llms={"default": GeneralLlm(model="openrouter/openai/gpt-oss-120b:free", temperature=0.3, timeout=40, allowed_tries=2), "summarizer": "openai/gpt-oss-120b:free", "researcher": "openai/gpt-oss-120b:free", "parser": "openai/gpt-oss-120b:free"},
+
+        llms={"default": GeneralLlm(model="openrouter/openai/gpt-oss-120b:free", temperature=0.3, timeout=40, allowed_tries=2), "summarizer": "openrouter/openai/gpt-oss-120b:free", "researcher": "openrouter/openai/gpt-oss-120b:free", "parser": "openrouter/openai/gpt-oss-120b:free"},
         research_reports_per_question=1,
         predictions_per_research_report=5,
         use_research_summary_to_forecast=False,
