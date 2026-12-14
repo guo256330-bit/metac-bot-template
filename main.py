@@ -714,7 +714,8 @@ if __name__ == "__main__":
 
 
         
-        llms={"default": GeneralLlm(model="openrouter/z-ai/glm-5.3:free", temperature=0.3, timeout=40, allowed_tries=2), "summarizer": "openrouter/z-ai/glm-5.3:free", "researcher": "openrouter/z-ai/glm-5.3:free", "parser": "openrouter/z-ai/glm-5.3:free"},
+
+        llms={"default": GeneralLlm(model="openrouter/meta/muse-ember-1.1:free", temperature=0.3, timeout=40, allowed_tries=2), "summarizer": "openrouter/meta/muse-ember-1.1:free", "researcher": "openrouter/meta/muse-ember-1.1:free", "parser": "openrouter/meta/muse-ember-1.1:free"},
         research_reports_per_question=1,
         predictions_per_research_report=5,
         use_research_summary_to_forecast=False,
